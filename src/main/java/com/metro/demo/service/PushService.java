@@ -7,6 +7,8 @@ import com.metro.demo.model.PushToken;
 import com.metro.demo.model.SavedPlace;
 import com.metro.demo.model.Station;
 import com.metro.demo.model.Trip;
+import com.metro.demo.model.enums.AlertTypeEnum;
+import com.metro.demo.model.enums.LineEnum;
 import com.metro.demo.model.enums.TripStatusEnum;
 import com.metro.demo.model.request.PushTokenRequest;
 import com.metro.demo.model.response.AlertResponse;
@@ -21,7 +23,9 @@ import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.dao.DuplicateKeyException;
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 import reactor.core.scheduler.Schedulers;
@@ -57,6 +61,34 @@ public class PushService {
                         .updatedAt(Instant.now())
                         .build())
                 .then();
+    }
+
+    /**
+     * Push de teste so para os aparelhos de quem pediu. Imita um alerta da primeira linha marcada no perfil
+     * (ou Linha 1), entao tocar nele testa tambem a abertura da linha. Devolve quantos aparelhos receberam.
+     */
+    public Mono<Integer> sendTest(String userId) {
+        if (messaging.getIfAvailable() == null) {
+            return Mono.error(new ResponseStatusException(HttpStatus.SERVICE_UNAVAILABLE, "Push desligado no servidor"));
+        }
+        return tokenRepository.findByUserIdIn(List.of(userId))
+                .collectList()
+                .flatMap(tokens -> {
+                    if (tokens.isEmpty()) {
+                        return Mono.error(new ResponseStatusException(HttpStatus.NOT_FOUND, "Nenhum aparelho com push ligado"));
+                    }
+                    LineEnum line = tokens.stream()
+                            .flatMap(t -> t.lines() == null ? java.util.stream.Stream.empty() : t.lines().stream())
+                            .findFirst().orElse(LineEnum.BLUE);
+                    AlertResponse fake = new AlertResponse("teste-" + Instant.now().toEpochMilli(), line,
+                            AlertTypeEnum.SLOW, null, null, null, null, PushUtil.MIN_CONFIRMATIONS, Instant.now(), true);
+                    MulticastMessage message = build(fake, tokens.stream().map(PushToken::token).toList(),
+                            "Teste: " + util.title(fake), "Notificação de teste. Toque para abrir a linha.");
+                    return Mono.fromCallable(() -> messaging.getObject().sendEachForMulticast(message))
+                            .subscribeOn(Schedulers.boundedElastic())
+                            .flatMap(r -> removeDead(tokens.stream().map(PushToken::token).toList(), r.getResponses())
+                                    .thenReturn(r.getSuccessCount()));
+                });
     }
 
     public Mono<Void> deleteToken(String userId, String token) {
@@ -108,12 +140,12 @@ public class PushService {
                 .distinct();
     }
 
-    private Mono<Void> send(AlertResponse alert, List<String> tokens) {
-        MulticastMessage message = MulticastMessage.builder()
+    private MulticastMessage build(AlertResponse alert, List<String> tokens, String title, String body) {
+        return MulticastMessage.builder()
                 .addAllTokens(tokens)
                 .setNotification(Notification.builder()
-                        .setTitle(util.title(alert))
-                        .setBody(util.body(alert))
+                        .setTitle(title)
+                        .setBody(body)
                         .build())
                 .putData("kind", "alert")
                 .putData("alertId", alert.id())
@@ -127,6 +159,10 @@ public class PushService {
                                 .build())
                         .build())
                 .build();
+    }
+
+    private Mono<Void> send(AlertResponse alert, List<String> tokens) {
+        MulticastMessage message = build(alert, tokens, util.title(alert), util.body(alert));
         return Mono.fromCallable(() -> messaging.getObject().sendEachForMulticast(message))
                 .subscribeOn(Schedulers.boundedElastic())
                 .flatMap(result -> {

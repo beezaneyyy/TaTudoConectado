@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: demo
+  mongodb:
+    database: metro
+  data:
+    mongodb:
+      auto-index-creation: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://securetoken.google.com/tatu-cc884
+          audiences: tatu-cc884
+cors:
+  # Origens do app: Vite no dev e o WebView do Capacitor no APK (Android usa https://localhost)
+  allowed-origins: http://localhost:5173,https://localhost,http://localhost,capacitor://localhost
+
+push:
+  # Caminho do JSON da conta de servico do Firebase. Vazio = push desligado (o resto do back roda normal)
+  credentials: ${FIREBASE_CREDENTIALS:}

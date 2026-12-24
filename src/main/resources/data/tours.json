@@ -1,0 +1,8 @@
+[
+  { "id": "masp", "name": "MASP", "stationId": "green-trianon-masp", "walkMinutes": 2 },
+  { "id": "luz", "name": "Pinacoteca", "stationId": "blue-luz", "walkMinutes": 3 },
+  { "id": "ibira", "name": "Parque Ibirapuera", "stationId": "lilac-aacd-servidor", "walkMinutes": 20 },
+  { "id": "liber", "name": "Liberdade", "stationId": "blue-japao-liberdade", "walkMinutes": 0 },
+  { "id": "se", "name": "Catedral da Sé", "stationId": "blue-se", "walkMinutes": 0 },
+  { "id": "beco", "name": "Beco do Batman", "stationId": "green-vila-madalena", "walkMinutes": 15 }
+]

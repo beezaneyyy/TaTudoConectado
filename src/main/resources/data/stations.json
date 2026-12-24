@@ -1,0 +1,2592 @@
+[
+  {
+    "id": "blue-tucuruvi",
+    "name": "Tucuruvi",
+    "line": "BLUE",
+    "position": 1,
+    "transfer": false,
+    "latitude": -23.480075,
+    "longitude": -46.60327,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING"
+    ]
+  },
+  {
+    "id": "blue-parada-inglesa",
+    "name": "Parada Inglesa",
+    "line": "BLUE",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.487023,
+    "longitude": -46.608931,
+    "tags": [
+      "BUS_TERMINAL"
+    ]
+  },
+  {
+    "id": "blue-jardim-sao-paulo-ayrton-senna",
+    "name": "Jardim São Paulo-Ayrton Senna",
+    "line": "BLUE",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.492403,
+    "longitude": -46.61701,
+    "tags": []
+  },
+  {
+    "id": "blue-santana",
+    "name": "Santana",
+    "line": "BLUE",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.502437,
+    "longitude": -46.625089,
+    "tags": [
+      "BUS_TERMINAL"
+    ]
+  },
+  {
+    "id": "blue-carandiru",
+    "name": "Carandiru",
+    "line": "BLUE",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.509128,
+    "longitude": -46.625203,
+    "tags": []
+  },
+  {
+    "id": "blue-portuguesa-tiete",
+    "name": "Portuguesa-Tietê",
+    "line": "BLUE",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.516236,
+    "longitude": -46.6254,
+    "tags": [
+      "COACH_STATION",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-armenia",
+    "name": "Armênia",
+    "line": "BLUE",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.525148,
+    "longitude": -46.628876,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-tiradentes",
+    "name": "Tiradentes",
+    "line": "BLUE",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.530911,
+    "longitude": -46.632538,
+    "tags": []
+  },
+  {
+    "id": "blue-luz",
+    "name": "Luz",
+    "line": "BLUE",
+    "position": 9,
+    "transfer": true,
+    "latitude": -23.535389,
+    "longitude": -46.634438,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-sao-bento",
+    "name": "São Bento",
+    "line": "BLUE",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.544036,
+    "longitude": -46.634317,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-se",
+    "name": "Sé",
+    "line": "BLUE",
+    "position": 11,
+    "transfer": true,
+    "latitude": -23.550443,
+    "longitude": -46.633446,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-japao-liberdade",
+    "name": "Japão-Liberdade",
+    "line": "BLUE",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.555229,
+    "longitude": -46.635862,
+    "tags": []
+  },
+  {
+    "id": "blue-sao-joaquim",
+    "name": "São Joaquim",
+    "line": "BLUE",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.561816,
+    "longitude": -46.638657,
+    "tags": []
+  },
+  {
+    "id": "blue-vergueiro",
+    "name": "Vergueiro",
+    "line": "BLUE",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.568764,
+    "longitude": -46.639937,
+    "tags": []
+  },
+  {
+    "id": "blue-paraiso",
+    "name": "Paraíso",
+    "line": "BLUE",
+    "position": 15,
+    "transfer": true,
+    "latitude": -23.575386,
+    "longitude": -46.64096,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-ana-rosa",
+    "name": "Ana Rosa",
+    "line": "BLUE",
+    "position": 16,
+    "transfer": true,
+    "latitude": -23.581442,
+    "longitude": -46.638379,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-vila-mariana",
+    "name": "Vila Mariana",
+    "line": "BLUE",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.589153,
+    "longitude": -46.634664,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-santa-cruz",
+    "name": "Santa Cruz",
+    "line": "BLUE",
+    "position": 18,
+    "transfer": true,
+    "latitude": -23.599035,
+    "longitude": -46.636675,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-praca-da-arvore",
+    "name": "Praça da Árvore",
+    "line": "BLUE",
+    "position": 19,
+    "transfer": false,
+    "latitude": -23.610568,
+    "longitude": -46.6379,
+    "tags": []
+  },
+  {
+    "id": "blue-saude",
+    "name": "Saúde",
+    "line": "BLUE",
+    "position": 20,
+    "transfer": false,
+    "latitude": -23.618426,
+    "longitude": -46.639204,
+    "tags": []
+  },
+  {
+    "id": "blue-sao-judas",
+    "name": "São Judas",
+    "line": "BLUE",
+    "position": 21,
+    "transfer": false,
+    "latitude": -23.625584,
+    "longitude": -46.640817,
+    "tags": []
+  },
+  {
+    "id": "blue-conceicao",
+    "name": "Conceição",
+    "line": "BLUE",
+    "position": 22,
+    "transfer": false,
+    "latitude": -23.635011,
+    "longitude": -46.641295,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "blue-jabaquara",
+    "name": "Jabaquara",
+    "line": "BLUE",
+    "position": 23,
+    "transfer": false,
+    "latitude": -23.646307,
+    "longitude": -46.641115,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-vila-madalena",
+    "name": "Vila Madalena",
+    "line": "GREEN",
+    "position": 1,
+    "transfer": false,
+    "latitude": -23.546496,
+    "longitude": -46.691124,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-sumare",
+    "name": "Sumaré",
+    "line": "GREEN",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.551028,
+    "longitude": -46.677587,
+    "tags": []
+  },
+  {
+    "id": "green-clinicas",
+    "name": "Clínicas",
+    "line": "GREEN",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.554051,
+    "longitude": -46.670884,
+    "tags": []
+  },
+  {
+    "id": "green-consolacao",
+    "name": "Consolação",
+    "line": "GREEN",
+    "position": 4,
+    "transfer": true,
+    "latitude": -23.557007,
+    "longitude": -46.661612,
+    "tags": []
+  },
+  {
+    "id": "green-trianon-masp",
+    "name": "Trianon-Masp",
+    "line": "GREEN",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.563312,
+    "longitude": -46.654203,
+    "tags": []
+  },
+  {
+    "id": "green-brigadeiro",
+    "name": "Brigadeiro",
+    "line": "GREEN",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.568589,
+    "longitude": -46.647763,
+    "tags": []
+  },
+  {
+    "id": "green-paraiso",
+    "name": "Paraíso",
+    "line": "GREEN",
+    "position": 7,
+    "transfer": true,
+    "latitude": -23.575386,
+    "longitude": -46.64096,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-ana-rosa",
+    "name": "Ana Rosa",
+    "line": "GREEN",
+    "position": 8,
+    "transfer": true,
+    "latitude": -23.581442,
+    "longitude": -46.638379,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-chacara-klabin",
+    "name": "Chácara Klabin",
+    "line": "GREEN",
+    "position": 9,
+    "transfer": true,
+    "latitude": -23.592681,
+    "longitude": -46.630681,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-santos-imigrantes",
+    "name": "Santos-Imigrantes",
+    "line": "GREEN",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.595909,
+    "longitude": -46.620714,
+    "tags": []
+  },
+  {
+    "id": "green-alto-do-ipiranga",
+    "name": "Alto do Ipiranga",
+    "line": "GREEN",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.602237,
+    "longitude": -46.612486,
+    "tags": []
+  },
+  {
+    "id": "green-sacoma",
+    "name": "Sacomã",
+    "line": "GREEN",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.601282,
+    "longitude": -46.602555,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-tamanduatei",
+    "name": "Tamanduateí",
+    "line": "GREEN",
+    "position": 13,
+    "transfer": true,
+    "latitude": -23.592782,
+    "longitude": -46.589511,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "green-vila-prudente",
+    "name": "Vila Prudente",
+    "line": "GREEN",
+    "position": 14,
+    "transfer": true,
+    "latitude": -23.584427,
+    "longitude": -46.581938,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-palmeiras-barra-funda",
+    "name": "Palmeiras-Barra Funda",
+    "line": "RED",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.525974,
+    "longitude": -46.667468,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-marechal-deodoro",
+    "name": "Marechal Deodoro",
+    "line": "RED",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.533981,
+    "longitude": -46.655899,
+    "tags": []
+  },
+  {
+    "id": "red-santa-cecilia",
+    "name": "Santa Cecília",
+    "line": "RED",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.539324,
+    "longitude": -46.648957,
+    "tags": [
+      "BUS_TERMINAL"
+    ]
+  },
+  {
+    "id": "red-republica",
+    "name": "República",
+    "line": "RED",
+    "position": 4,
+    "transfer": true,
+    "latitude": -23.543017,
+    "longitude": -46.643954,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-anhangabau",
+    "name": "Anhangabaú",
+    "line": "RED",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.547744,
+    "longitude": -46.639346,
+    "tags": [
+      "BUS_TERMINAL"
+    ]
+  },
+  {
+    "id": "red-se",
+    "name": "Sé",
+    "line": "RED",
+    "position": 6,
+    "transfer": true,
+    "latitude": -23.550443,
+    "longitude": -46.633446,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-pedro-ii",
+    "name": "Pedro II",
+    "line": "RED",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.549699,
+    "longitude": -46.625982,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-bras",
+    "name": "Brás",
+    "line": "RED",
+    "position": 8,
+    "transfer": true,
+    "latitude": -23.547858,
+    "longitude": -46.61592,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-bresser-mooca",
+    "name": "Bresser-Mooca",
+    "line": "RED",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.546504,
+    "longitude": -46.60693,
+    "tags": []
+  },
+  {
+    "id": "red-belem",
+    "name": "Belém",
+    "line": "RED",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.542872,
+    "longitude": -46.589615,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-tatuape",
+    "name": "Tatuapé",
+    "line": "RED",
+    "position": 11,
+    "transfer": true,
+    "latitude": -23.540252,
+    "longitude": -46.576642,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-carrao",
+    "name": "Carrão",
+    "line": "RED",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.537887,
+    "longitude": -46.564262,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-penha",
+    "name": "Penha",
+    "line": "RED",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.533495,
+    "longitude": -46.542669,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-vila-matilde",
+    "name": "Vila Matilde",
+    "line": "RED",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.531917,
+    "longitude": -46.530873,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-guilhermina-esperanca",
+    "name": "Guilhermina-Esperança",
+    "line": "RED",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.529305,
+    "longitude": -46.51664,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-patriarca",
+    "name": "Patriarca",
+    "line": "RED",
+    "position": 16,
+    "transfer": false,
+    "latitude": -23.530046,
+    "longitude": -46.501055,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-artur-alvim",
+    "name": "Artur Alvim",
+    "line": "RED",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.540244,
+    "longitude": -46.484706,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "red-corinthians-itaquera",
+    "name": "Corinthians-Itaquera",
+    "line": "RED",
+    "position": 18,
+    "transfer": true,
+    "latitude": -23.542299,
+    "longitude": -46.471207,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-luz",
+    "name": "Luz",
+    "line": "YELLOW",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.535389,
+    "longitude": -46.634438,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-republica",
+    "name": "República",
+    "line": "YELLOW",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.543017,
+    "longitude": -46.643954,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-higienopolis-mackenzie",
+    "name": "Higienópolis-Mackenzie",
+    "line": "YELLOW",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.54861,
+    "longitude": -46.652314,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-paulista",
+    "name": "Paulista",
+    "line": "YELLOW",
+    "position": 4,
+    "transfer": true,
+    "latitude": -23.555342,
+    "longitude": -46.662241,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-oscar-freire",
+    "name": "Oscar Freire",
+    "line": "YELLOW",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.560891,
+    "longitude": -46.671935,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-fradique-coutinho",
+    "name": "Fradique Coutinho",
+    "line": "YELLOW",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.566389,
+    "longitude": -46.684057,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-faria-lima",
+    "name": "Faria Lima",
+    "line": "YELLOW",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.570923,
+    "longitude": -46.690808,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-pinheiros",
+    "name": "Pinheiros",
+    "line": "YELLOW",
+    "position": 8,
+    "transfer": true,
+    "latitude": -23.567249,
+    "longitude": -46.701951,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-butanta",
+    "name": "Butantã",
+    "line": "YELLOW",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.5719,
+    "longitude": -46.70809,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-sao-paulo-morumbi",
+    "name": "São Paulo-Morumbi",
+    "line": "YELLOW",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.586137,
+    "longitude": -46.723912,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "yellow-vila-sonia",
+    "name": "Vila Sônia",
+    "line": "YELLOW",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.593552,
+    "longitude": -46.734794,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-capao-redondo",
+    "name": "Capão Redondo",
+    "line": "LILAC",
+    "position": 1,
+    "transfer": false,
+    "latitude": -23.659169,
+    "longitude": -46.768001,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-campo-limpo",
+    "name": "Campo Limpo",
+    "line": "LILAC",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.649287,
+    "longitude": -46.758948,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-vila-das-belezas",
+    "name": "Vila das Belezas",
+    "line": "LILAC",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.640248,
+    "longitude": -46.745769,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-giovanni-gronchi",
+    "name": "Giovanni Gronchi",
+    "line": "LILAC",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.643917,
+    "longitude": -46.734104,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-santo-amaro",
+    "name": "Santo Amaro",
+    "line": "LILAC",
+    "position": 5,
+    "transfer": true,
+    "latitude": -23.655721,
+    "longitude": -46.721011,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-largo-treze",
+    "name": "Largo Treze",
+    "line": "LILAC",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.654458,
+    "longitude": -46.710166,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-adolfo-pinheiro",
+    "name": "Adolfo Pinheiro",
+    "line": "LILAC",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.650096,
+    "longitude": -46.704168,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-alto-da-boa-vista",
+    "name": "Alto da Boa Vista",
+    "line": "LILAC",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.641634,
+    "longitude": -46.69942,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-borba-gato",
+    "name": "Borba Gato",
+    "line": "LILAC",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.633466,
+    "longitude": -46.692867,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-brooklin",
+    "name": "Brooklin",
+    "line": "LILAC",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.626802,
+    "longitude": -46.688128,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-campo-belo",
+    "name": "Campo Belo",
+    "line": "LILAC",
+    "position": 11,
+    "transfer": true,
+    "latitude": -23.6186,
+    "longitude": -46.682265,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-eucaliptos",
+    "name": "Eucaliptos",
+    "line": "LILAC",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.61009,
+    "longitude": -46.668442,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-moema",
+    "name": "Moema",
+    "line": "LILAC",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.603496,
+    "longitude": -46.662058,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-aacd-servidor",
+    "name": "AACD-Servidor",
+    "line": "LILAC",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.597626,
+    "longitude": -46.652392,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-hospital-sao-paulo",
+    "name": "Hospital São Paulo",
+    "line": "LILAC",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.598509,
+    "longitude": -46.64558,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-santa-cruz",
+    "name": "Santa Cruz",
+    "line": "LILAC",
+    "position": 16,
+    "transfer": true,
+    "latitude": -23.599035,
+    "longitude": -46.636675,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "lilac-chacara-klabin",
+    "name": "Chácara Klabin",
+    "line": "LILAC",
+    "position": 17,
+    "transfer": true,
+    "latitude": -23.592681,
+    "longitude": -46.630681,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-vila-prudente",
+    "name": "Vila Prudente",
+    "line": "SILVER",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.584427,
+    "longitude": -46.581938,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-oratorio",
+    "name": "Oratório",
+    "line": "SILVER",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.582102,
+    "longitude": -46.561639,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-sao-lucas",
+    "name": "São Lucas",
+    "line": "SILVER",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.588935,
+    "longitude": -46.544635,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-camilo-haddad",
+    "name": "Camilo Haddad",
+    "line": "SILVER",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.59554,
+    "longitude": -46.537576,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-vila-tolstoi",
+    "name": "Vila Tolstói",
+    "line": "SILVER",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.600835,
+    "longitude": -46.527217,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-vila-uniao",
+    "name": "Vila União",
+    "line": "SILVER",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.602965,
+    "longitude": -46.515557,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-jardim-planalto",
+    "name": "Jardim Planalto",
+    "line": "SILVER",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.606538,
+    "longitude": -46.507614,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-sapopemba",
+    "name": "Sapopemba",
+    "line": "SILVER",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.614706,
+    "longitude": -46.500831,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-fazenda-da-juta",
+    "name": "Fazenda da Juta",
+    "line": "SILVER",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.611818,
+    "longitude": -46.48747,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-sao-mateus",
+    "name": "São Mateus",
+    "line": "SILVER",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.612319,
+    "longitude": -46.477304,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "silver-jardim-colonial",
+    "name": "Jardim Colonial",
+    "line": "SILVER",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.599214,
+    "longitude": -46.469065,
+    "tags": []
+  },
+  {
+    "id": "orange-perdizes",
+    "name": "Perdizes",
+    "line": "ORANGE",
+    "position": 1,
+    "transfer": false,
+    "latitude": -23.532073,
+    "longitude": -46.676607,
+    "tags": []
+  },
+  {
+    "id": "orange-sesc-pompeia",
+    "name": "SESC-Pompeia",
+    "line": "ORANGE",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.527262,
+    "longitude": -46.683243,
+    "tags": []
+  },
+  {
+    "id": "orange-agua-branca",
+    "name": "Água Branca",
+    "line": "ORANGE",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.520532,
+    "longitude": -46.688122,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "orange-santa-marina",
+    "name": "Santa Marina",
+    "line": "ORANGE",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.514058,
+    "longitude": -46.691657,
+    "tags": []
+  },
+  {
+    "id": "orange-freguesia-do-o",
+    "name": "Freguesia do Ó",
+    "line": "ORANGE",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.501748,
+    "longitude": -46.693631,
+    "tags": []
+  },
+  {
+    "id": "orange-joao-paulo-i",
+    "name": "João Paulo I",
+    "line": "ORANGE",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.493604,
+    "longitude": -46.691403,
+    "tags": []
+  },
+  {
+    "id": "ruby-palmeiras-barra-funda",
+    "name": "Palmeiras-Barra Funda",
+    "line": "RUBY",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.525397,
+    "longitude": -46.667403,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-agua-branca",
+    "name": "Água Branca",
+    "line": "RUBY",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.521383,
+    "longitude": -46.689103,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-lapa",
+    "name": "Lapa",
+    "line": "RUBY",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.517415,
+    "longitude": -46.704404,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-piqueri",
+    "name": "Piqueri",
+    "line": "RUBY",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.50381,
+    "longitude": -46.715016,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-pirituba",
+    "name": "Pirituba",
+    "line": "RUBY",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.488371,
+    "longitude": -46.726437,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-vila-clarice",
+    "name": "Vila Clarice",
+    "line": "RUBY",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.469315,
+    "longitude": -46.744952,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-jaragua",
+    "name": "Jaraguá",
+    "line": "RUBY",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.454757,
+    "longitude": -46.739221,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-vila-aurora",
+    "name": "Vila Aurora",
+    "line": "RUBY",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.437142,
+    "longitude": -46.747482,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-perus",
+    "name": "Perus",
+    "line": "RUBY",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.404691,
+    "longitude": -46.753883,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-caieiras",
+    "name": "Caieiras",
+    "line": "RUBY",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.365812,
+    "longitude": -46.751243,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-franco-da-rocha",
+    "name": "Franco da Rocha",
+    "line": "RUBY",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.329396,
+    "longitude": -46.726264,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-baltazar-fidelis",
+    "name": "Baltazar Fidélis",
+    "line": "RUBY",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.309869,
+    "longitude": -46.723762,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-francisco-morato",
+    "name": "Francisco Morato",
+    "line": "RUBY",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.282071,
+    "longitude": -46.742542,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-botujuru",
+    "name": "Botujuru",
+    "line": "RUBY",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.235947,
+    "longitude": -46.767579,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-campo-limpo-paulista",
+    "name": "Campo Limpo Paulista",
+    "line": "RUBY",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.206751,
+    "longitude": -46.78537,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-varzea-paulista",
+    "name": "Várzea Paulista",
+    "line": "RUBY",
+    "position": 16,
+    "transfer": false,
+    "latitude": -23.20891,
+    "longitude": -46.82919,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "ruby-jundiai",
+    "name": "Jundiaí",
+    "line": "RUBY",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.194779,
+    "longitude": -46.872495,
+    "tags": []
+  },
+  {
+    "id": "diamond-julio-prestes",
+    "name": "Júlio Prestes",
+    "line": "DIAMOND",
+    "position": 1,
+    "transfer": false,
+    "latitude": -23.533062,
+    "longitude": -46.640503,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-palmeiras-barra-funda",
+    "name": "Palmeiras-Barra Funda",
+    "line": "DIAMOND",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.525566,
+    "longitude": -46.667402,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-lapa",
+    "name": "Lapa",
+    "line": "DIAMOND",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.519625,
+    "longitude": -46.699987,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-domingos-de-moraes",
+    "name": "Domingos de Moraes",
+    "line": "DIAMOND",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.518721,
+    "longitude": -46.721473,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-imperatriz-leopoldina",
+    "name": "Imperatriz Leopoldina",
+    "line": "DIAMOND",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.524254,
+    "longitude": -46.738349,
+    "tags": []
+  },
+  {
+    "id": "diamond-presidente-altino",
+    "name": "Presidente Altino",
+    "line": "DIAMOND",
+    "position": 6,
+    "transfer": true,
+    "latitude": -23.531172,
+    "longitude": -46.76186,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-osasco",
+    "name": "Osasco",
+    "line": "DIAMOND",
+    "position": 7,
+    "transfer": true,
+    "latitude": -23.527687,
+    "longitude": -46.775809,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-comandante-sampaio",
+    "name": "Comandante Sampaio",
+    "line": "DIAMOND",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.525454,
+    "longitude": -46.797234,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-quitauna",
+    "name": "Quitaúna",
+    "line": "DIAMOND",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.522645,
+    "longitude": -46.807071,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-general-miguel-costa",
+    "name": "General Miguel Costa",
+    "line": "DIAMOND",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.52337,
+    "longitude": -46.81581,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-carapicuiba",
+    "name": "Carapicuíba",
+    "line": "DIAMOND",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.517978,
+    "longitude": -46.835929,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-santa-terezinha",
+    "name": "Santa Terezinha",
+    "line": "DIAMOND",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.516561,
+    "longitude": -46.848019,
+    "tags": []
+  },
+  {
+    "id": "diamond-antonio-joao",
+    "name": "Antônio João",
+    "line": "DIAMOND",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.516307,
+    "longitude": -46.859765,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-barueri",
+    "name": "Barueri",
+    "line": "DIAMOND",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.512627,
+    "longitude": -46.875943,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-jardim-belval",
+    "name": "Jardim Belval",
+    "line": "DIAMOND",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.514793,
+    "longitude": -46.889494,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-jardim-silveira",
+    "name": "Jardim Silveira",
+    "line": "DIAMOND",
+    "position": 16,
+    "transfer": false,
+    "latitude": -23.523449,
+    "longitude": -46.89359,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-jandira",
+    "name": "Jandira",
+    "line": "DIAMOND",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.527531,
+    "longitude": -46.902368,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-sagrado-coracao",
+    "name": "Sagrado Coração",
+    "line": "DIAMOND",
+    "position": 18,
+    "transfer": false,
+    "latitude": -23.529092,
+    "longitude": -46.917263,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-engenheiro-cardoso",
+    "name": "Engenheiro Cardoso",
+    "line": "DIAMOND",
+    "position": 19,
+    "transfer": false,
+    "latitude": -23.535189,
+    "longitude": -46.928615,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-itapevi",
+    "name": "Itapevi",
+    "line": "DIAMOND",
+    "position": 20,
+    "transfer": false,
+    "latitude": -23.545561,
+    "longitude": -46.935249,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-santa-rita",
+    "name": "Santa Rita",
+    "line": "DIAMOND",
+    "position": 21,
+    "transfer": false,
+    "latitude": -23.544869,
+    "longitude": -46.947746,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-ambuita",
+    "name": "Ambuitá",
+    "line": "DIAMOND",
+    "position": 22,
+    "transfer": false,
+    "latitude": -23.530229,
+    "longitude": -46.972747,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "diamond-amador-bueno",
+    "name": "Amador Bueno",
+    "line": "DIAMOND",
+    "position": 23,
+    "transfer": false,
+    "latitude": -23.530645,
+    "longitude": -46.984468,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-osasco",
+    "name": "Osasco",
+    "line": "EMERALD",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.527763,
+    "longitude": -46.775871,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-presidente-altino",
+    "name": "Presidente Altino",
+    "line": "EMERALD",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.531275,
+    "longitude": -46.761754,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-ceasa",
+    "name": "Ceasa",
+    "line": "EMERALD",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.538185,
+    "longitude": -46.74181,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-villa-lobos-jaguare",
+    "name": "Villa Lobos-Jaguaré",
+    "line": "EMERALD",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.546459,
+    "longitude": -46.732391,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-cidade-universitaria",
+    "name": "Cidade Universitária",
+    "line": "EMERALD",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.557651,
+    "longitude": -46.711936,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-pinheiros",
+    "name": "Pinheiros",
+    "line": "EMERALD",
+    "position": 6,
+    "transfer": true,
+    "latitude": -23.567382,
+    "longitude": -46.702795,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-hebraica-reboucas",
+    "name": "Hebraica-Rebouças",
+    "line": "EMERALD",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.574055,
+    "longitude": -46.698196,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-cidade-jardim",
+    "name": "Cidade Jardim",
+    "line": "EMERALD",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.585227,
+    "longitude": -46.691241,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-vila-olimpia",
+    "name": "Vila Olímpia",
+    "line": "EMERALD",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.593801,
+    "longitude": -46.692827,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-berrini",
+    "name": "Berrini",
+    "line": "EMERALD",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.605107,
+    "longitude": -46.696994,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-morumbi",
+    "name": "Morumbi",
+    "line": "EMERALD",
+    "position": 11,
+    "transfer": true,
+    "latitude": -23.621989,
+    "longitude": -46.702042,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-granja-julieta",
+    "name": "Granja Julieta",
+    "line": "EMERALD",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.628112,
+    "longitude": -46.712606,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-joao-dias",
+    "name": "João Dias",
+    "line": "EMERALD",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.640416,
+    "longitude": -46.723983,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-santo-amaro",
+    "name": "Santo Amaro",
+    "line": "EMERALD",
+    "position": 14,
+    "transfer": true,
+    "latitude": -23.656729,
+    "longitude": -46.718692,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-socorro",
+    "name": "Socorro",
+    "line": "EMERALD",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.66352,
+    "longitude": -46.710899,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-jurubatuba",
+    "name": "Jurubatuba",
+    "line": "EMERALD",
+    "position": 16,
+    "transfer": false,
+    "latitude": -23.677975,
+    "longitude": -46.701782,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-autodromo",
+    "name": "Autódromo",
+    "line": "EMERALD",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.706006,
+    "longitude": -46.688393,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-primavera-interlagos",
+    "name": "Primavera-Interlagos",
+    "line": "EMERALD",
+    "position": 18,
+    "transfer": false,
+    "latitude": -23.723475,
+    "longitude": -46.691805,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-grajau",
+    "name": "Grajaú",
+    "line": "EMERALD",
+    "position": 19,
+    "transfer": false,
+    "latitude": -23.736206,
+    "longitude": -46.69693,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-mendes-vila-natal",
+    "name": "Mendes-Vila Natal",
+    "line": "EMERALD",
+    "position": 20,
+    "transfer": false,
+    "latitude": -23.754215,
+    "longitude": -46.709299,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "emerald-varginha",
+    "name": "Varginha",
+    "line": "EMERALD",
+    "position": 21,
+    "transfer": false,
+    "latitude": -23.770191,
+    "longitude": -46.712016,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-palmeiras-barra-funda",
+    "name": "Palmeiras-Barra Funda",
+    "line": "TURQUOISE",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.525528,
+    "longitude": -46.6674,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-luz",
+    "name": "Luz",
+    "line": "TURQUOISE",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.535327,
+    "longitude": -46.634895,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-bras",
+    "name": "Brás",
+    "line": "TURQUOISE",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.545401,
+    "longitude": -46.616478,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-juventus-mooca",
+    "name": "Juventus-Mooca",
+    "line": "TURQUOISE",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.558012,
+    "longitude": -46.608156,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-ipiranga",
+    "name": "Ipiranga",
+    "line": "TURQUOISE",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.582697,
+    "longitude": -46.596483,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-tamanduatei",
+    "name": "Tamanduateí",
+    "line": "TURQUOISE",
+    "position": 6,
+    "transfer": true,
+    "latitude": -23.592614,
+    "longitude": -46.589454,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-sao-caetano-do-sul",
+    "name": "São Caetano do Sul",
+    "line": "TURQUOISE",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.609967,
+    "longitude": -46.570042,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-utinga",
+    "name": "Utinga",
+    "line": "TURQUOISE",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.626232,
+    "longitude": -46.544107,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-prefeito-saladino",
+    "name": "Prefeito Saladino",
+    "line": "TURQUOISE",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.638353,
+    "longitude": -46.536673,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-prefeito-celso-daniel-santo-andre",
+    "name": "Prefeito Celso Daniel-Santo André",
+    "line": "TURQUOISE",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.652038,
+    "longitude": -46.528081,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-capuava",
+    "name": "Capuava",
+    "line": "TURQUOISE",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.658096,
+    "longitude": -46.489324,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-maua",
+    "name": "Mauá",
+    "line": "TURQUOISE",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.668201,
+    "longitude": -46.461511,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-guapituba",
+    "name": "Guapituba",
+    "line": "TURQUOISE",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.692386,
+    "longitude": -46.448509,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-ribeirao-pires",
+    "name": "Ribeirão Pires",
+    "line": "TURQUOISE",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.714654,
+    "longitude": -46.413797,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "turquoise-rio-grande-da-serra",
+    "name": "Rio Grande da Serra",
+    "line": "TURQUOISE",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.743426,
+    "longitude": -46.391728,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-palmeiras-barra-funda",
+    "name": "Palmeiras-Barra Funda",
+    "line": "CORAL",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.525364,
+    "longitude": -46.667401,
+    "tags": [
+      "COACH_STATION",
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-luz",
+    "name": "Luz",
+    "line": "CORAL",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.535169,
+    "longitude": -46.634847,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-bras",
+    "name": "Brás",
+    "line": "CORAL",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.545301,
+    "longitude": -46.616309,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-tatuape",
+    "name": "Tatuapé",
+    "line": "CORAL",
+    "position": 4,
+    "transfer": true,
+    "latitude": -23.54018,
+    "longitude": -46.576536,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-corinthians-itaquera",
+    "name": "Corinthians-Itaquera",
+    "line": "CORAL",
+    "position": 5,
+    "transfer": true,
+    "latitude": -23.541931,
+    "longitude": -46.471158,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-dom-bosco",
+    "name": "Dom Bosco",
+    "line": "CORAL",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.541774,
+    "longitude": -46.447559,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-jose-bonifacio",
+    "name": "José Bonifácio",
+    "line": "CORAL",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.538897,
+    "longitude": -46.430952,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-guaianases",
+    "name": "Guaianases",
+    "line": "CORAL",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.542228,
+    "longitude": -46.415487,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-antonio-gianetti-neto",
+    "name": "Antonio Gianetti Neto",
+    "line": "CORAL",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.554258,
+    "longitude": -46.382981,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-ferraz-de-vasconcelos",
+    "name": "Ferraz de Vasconcelos",
+    "line": "CORAL",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.540442,
+    "longitude": -46.367973,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-poa",
+    "name": "Poá",
+    "line": "CORAL",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.524788,
+    "longitude": -46.342545,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-calmon-viana",
+    "name": "Calmon Viana",
+    "line": "CORAL",
+    "position": 12,
+    "transfer": true,
+    "latitude": -23.525534,
+    "longitude": -46.332675,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-suzano",
+    "name": "Suzano",
+    "line": "CORAL",
+    "position": 13,
+    "transfer": false,
+    "latitude": -23.534343,
+    "longitude": -46.307182,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-jundiapeba",
+    "name": "Jundiapeba",
+    "line": "CORAL",
+    "position": 14,
+    "transfer": false,
+    "latitude": -23.542825,
+    "longitude": -46.257368,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-braz-cubas",
+    "name": "Braz Cubas",
+    "line": "CORAL",
+    "position": 15,
+    "transfer": false,
+    "latitude": -23.535997,
+    "longitude": -46.224349,
+    "tags": []
+  },
+  {
+    "id": "coral-mogi-das-cruzes",
+    "name": "Mogi das Cruzes",
+    "line": "CORAL",
+    "position": 16,
+    "transfer": false,
+    "latitude": -23.521279,
+    "longitude": -46.197438,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "coral-estudantes",
+    "name": "Estudantes",
+    "line": "CORAL",
+    "position": 17,
+    "transfer": false,
+    "latitude": -23.515762,
+    "longitude": -46.185231,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-bras",
+    "name": "Brás",
+    "line": "SAPPHIRE",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.545155,
+    "longitude": -46.616065,
+    "tags": [
+      "BUS_TERMINAL",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-tatuape",
+    "name": "Tatuapé",
+    "line": "SAPPHIRE",
+    "position": 2,
+    "transfer": true,
+    "latitude": -23.540022,
+    "longitude": -46.576574,
+    "tags": [
+      "BUS_TERMINAL",
+      "SHOPPING",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-engenheiro-goulart",
+    "name": "Engenheiro Goulart",
+    "line": "SAPPHIRE",
+    "position": 3,
+    "transfer": true,
+    "latitude": -23.497825,
+    "longitude": -46.519108,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-usp-leste",
+    "name": "USP Leste",
+    "line": "SAPPHIRE",
+    "position": 4,
+    "transfer": false,
+    "latitude": -23.485431,
+    "longitude": -46.499776,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-comendador-ermelino",
+    "name": "Comendador Ermelino",
+    "line": "SAPPHIRE",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.484967,
+    "longitude": -46.481719,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-sao-miguel-paulista",
+    "name": "São Miguel Paulista",
+    "line": "SAPPHIRE",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.490579,
+    "longitude": -46.442972,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-jardim-helena-vila-mara",
+    "name": "Jardim Helena-Vila Mara",
+    "line": "SAPPHIRE",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.492628,
+    "longitude": -46.421651,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-itaim-paulista",
+    "name": "Itaim Paulista",
+    "line": "SAPPHIRE",
+    "position": 8,
+    "transfer": false,
+    "latitude": -23.493936,
+    "longitude": -46.40217,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-jardim-romano",
+    "name": "Jardim Romano",
+    "line": "SAPPHIRE",
+    "position": 9,
+    "transfer": false,
+    "latitude": -23.484746,
+    "longitude": -46.385324,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-engenheiro-manoel-feio",
+    "name": "Engenheiro Manoel Feio",
+    "line": "SAPPHIRE",
+    "position": 10,
+    "transfer": false,
+    "latitude": -23.47894,
+    "longitude": -46.366613,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-itaquaquecetuba",
+    "name": "Itaquaquecetuba",
+    "line": "SAPPHIRE",
+    "position": 11,
+    "transfer": false,
+    "latitude": -23.486564,
+    "longitude": -46.34722,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-aracare",
+    "name": "Aracaré",
+    "line": "SAPPHIRE",
+    "position": 12,
+    "transfer": false,
+    "latitude": -23.500487,
+    "longitude": -46.33909,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "sapphire-calmon-viana",
+    "name": "Calmon Viana",
+    "line": "SAPPHIRE",
+    "position": 13,
+    "transfer": true,
+    "latitude": -23.525434,
+    "longitude": -46.332585,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "jade-engenheiro-goulart",
+    "name": "Engenheiro Goulart",
+    "line": "JADE",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.497678,
+    "longitude": -46.519175,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "jade-guarulhos-cecap",
+    "name": "Guarulhos-Cecap",
+    "line": "JADE",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.446759,
+    "longitude": -46.494066,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "jade-aeroporto-guarulhos",
+    "name": "Aeroporto-Guarulhos",
+    "line": "JADE",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.432681,
+    "longitude": -46.493709,
+    "tags": [
+      "AIRPORT",
+      "TOILET"
+    ]
+  },
+  {
+    "id": "gold-morumbi",
+    "name": "Morumbi",
+    "line": "GOLD",
+    "position": 1,
+    "transfer": true,
+    "latitude": -23.622276,
+    "longitude": -46.702562,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "gold-chucri-zaidan",
+    "name": "Chucri Zaidan",
+    "line": "GOLD",
+    "position": 2,
+    "transfer": false,
+    "latitude": -23.61408,
+    "longitude": -46.695277,
+    "tags": []
+  },
+  {
+    "id": "gold-vila-cordeiro",
+    "name": "Vila Cordeiro",
+    "line": "GOLD",
+    "position": 3,
+    "transfer": false,
+    "latitude": -23.615697,
+    "longitude": -46.68838,
+    "tags": []
+  },
+  {
+    "id": "gold-campo-belo",
+    "name": "Campo Belo",
+    "line": "GOLD",
+    "position": 4,
+    "transfer": true,
+    "latitude": -23.618737,
+    "longitude": -46.683256,
+    "tags": [
+      "TOILET"
+    ]
+  },
+  {
+    "id": "gold-vereador-jose-diniz",
+    "name": "Vereador José Diniz",
+    "line": "GOLD",
+    "position": 5,
+    "transfer": false,
+    "latitude": -23.622215,
+    "longitude": -46.678783,
+    "tags": []
+  },
+  {
+    "id": "gold-brooklin-paulista",
+    "name": "Brooklin Paulista",
+    "line": "GOLD",
+    "position": 6,
+    "transfer": false,
+    "latitude": -23.629735,
+    "longitude": -46.673496,
+    "tags": []
+  },
+  {
+    "id": "gold-aeroporto-de-congonhas",
+    "name": "Aeroporto de Congonhas",
+    "line": "GOLD",
+    "position": 7,
+    "transfer": false,
+    "latitude": -23.62685,
+    "longitude": -46.661785,
+    "tags": [
+      "AIRPORT"
+    ]
+  }
+]

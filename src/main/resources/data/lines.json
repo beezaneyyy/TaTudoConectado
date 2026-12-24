@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "BLUE",
+    "number": 1,
+    "name": "Linha 1-Azul",
+    "color": "#0455A1",
+    "operator": "Metrô",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": true,
+    "payments": [
+      "BILHETE_UNICO",
+      "CONTACTLESS_CARD"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GREEN",
+    "number": 2,
+    "name": "Linha 2-Verde",
+    "color": "#007E5E",
+    "operator": "Metrô",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": true,
+    "payments": [
+      "BILHETE_UNICO",
+      "CONTACTLESS_CARD"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "RED",
+    "number": 3,
+    "name": "Linha 3-Vermelha",
+    "color": "#EE372F",
+    "operator": "Metrô",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": true,
+    "payments": [
+      "BILHETE_UNICO",
+      "CONTACTLESS_CARD"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "YELLOW",
+    "number": 4,
+    "name": "Linha 4-Amarela",
+    "color": "#FFD400",
+    "operator": "ViaQuatro",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "LILAC",
+    "number": 5,
+    "name": "Linha 5-Lilás",
+    "color": "#9B3894",
+    "operator": "ViaMobilidade",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ORANGE",
+    "number": 6,
+    "name": "Linha 6-Laranja",
+    "color": "#F58232",
+    "operator": "Linha Uni",
+    "hours": {
+      "weekday": {
+        "open": "10:00",
+        "close": "15:00"
+      },
+      "saturday": null,
+      "sunday": null
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "15:00"
+        }
+      ],
+      "saturday": null,
+      "sunday": null
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "15:00"
+        }
+      ],
+      "saturday": null,
+      "sunday": null
+    }
+  },
+  {
+    "id": "RUBY",
+    "number": 7,
+    "name": "Linha 7-Rubi",
+    "color": "#9E1766",
+    "operator": "TIC Trens",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "DIAMOND",
+    "number": 8,
+    "name": "Linha 8-Diamante",
+    "color": "#9E9E93",
+    "operator": "ViaMobilidade",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "EMERALD",
+    "number": 9,
+    "name": "Linha 9-Esmeralda",
+    "color": "#00A88E",
+    "operator": "ViaMobilidade",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "TURQUOISE",
+    "number": 10,
+    "name": "Linha 10-Turquesa",
+    "color": "#007C8F",
+    "operator": "CPTM",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "CORAL",
+    "number": 11,
+    "name": "Linha 11-Coral",
+    "color": "#F04E23",
+    "operator": "CPTM",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SAPPHIRE",
+    "number": 12,
+    "name": "Linha 12-Safira",
+    "color": "#083E89",
+    "operator": "CPTM",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "JADE",
+    "number": 13,
+    "name": "Linha 13-Jade",
+    "color": "#00B352",
+    "operator": "CPTM",
+    "hours": {
+      "weekday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:00",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:00",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:00",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:00",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "SILVER",
+    "number": 15,
+    "name": "Linha 15-Prata",
+    "color": "#9EA2A2",
+    "operator": "Metrô",
+    "hours": {
+      "weekday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "saturday": {
+        "open": "04:40",
+        "close": "00:00"
+      },
+      "sunday": {
+        "open": "04:40",
+        "close": "00:00"
+      }
+    },
+    "overnightSaturday": true,
+    "payments": [
+      "BILHETE_UNICO",
+      "CONTACTLESS_CARD"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "21:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "04:40",
+          "close": "06:00"
+        },
+        {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        {
+          "open": "19:00",
+          "close": "00:00"
+        }
+      ],
+      "saturday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ],
+      "sunday": [
+        {
+          "open": "04:40",
+          "close": "00:00"
+        }
+      ]
+    }
+  },
+  {
+    "id": "GOLD",
+    "number": 17,
+    "name": "Linha 17-Ouro",
+    "color": "#C9A227",
+    "operator": "Metrô",
+    "hours": {
+      "weekday": {
+        "open": "10:00",
+        "close": "15:00"
+      },
+      "saturday": null,
+      "sunday": null
+    },
+    "overnightSaturday": false,
+    "payments": [
+      "BILHETE_UNICO"
+    ],
+    "bikeHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "15:00"
+        }
+      ],
+      "saturday": null,
+      "sunday": null
+    },
+    "petHours": {
+      "weekday": [
+        {
+          "open": "10:00",
+          "close": "15:00"
+        }
+      ],
+      "saturday": null,
+      "sunday": null
+    }
+  }
+]
